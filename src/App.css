@@ -1,0 +1,599 @@
+/* ================= RESET ================= */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body,html{
+  width:100%;
+  height:100%;
+  font-family:"Poppins",sans-serif;
+}
+
+/* ================= LOADING SCREEN ================= */
+
+.loading-screen{
+  width:100vw;
+  height:100vh;
+
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+
+  background:linear-gradient(135deg,#eaf6ff,#cfe9ff,#eaf6ff);
+
+  position:fixed;
+  top:0;
+  left:0;
+}
+
+/* loader */
+
+.loader-wrapper{
+  position:relative;
+  width:180px;
+  height:180px;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.pulse-circle{
+  position:absolute;
+  width:140px;
+  height:140px;
+  border-radius:50%;
+  background:rgba(255,255,255,0.6);
+  animation:pulse 2s infinite;
+}
+
+@keyframes pulse{
+  0%{transform:scale(.9);opacity:.8;}
+  50%{transform:scale(1.2);opacity:.3;}
+  100%{transform:scale(.9);opacity:.8;}
+}
+
+.heart{
+  font-size:55px;
+  z-index:2;
+  animation:heartbeat 1.2s infinite;
+}
+
+@keyframes heartbeat{
+  0%{transform:scale(1)}
+  25%{transform:scale(1.15)}
+  50%{transform:scale(1)}
+  75%{transform:scale(1.2)}
+  100%{transform:scale(1)}
+}
+
+/* orbit */
+
+.orbit{
+  position:absolute;
+  font-size:22px;
+  animation:orbit 6s linear infinite;
+}
+
+.orbit1{top:-10px;left:70px;}
+.orbit2{left:-10px;top:70px;}
+.orbit3{bottom:-10px;right:70px;}
+
+@keyframes orbit{
+  from{transform:rotate(0deg) translateX(70px) rotate(0deg);}
+  to{transform:rotate(360deg) translateX(70px) rotate(-360deg);}
+}
+
+/* text */
+
+.loading-text{
+  margin-top:30px;
+  font-size:22px;
+  color:#2b6cb0;
+  animation:fade 2s infinite;
+}
+
+@keyframes fade{
+  0%,100%{opacity:1}
+  50%{opacity:.4}
+}
+
+/* ================= MENU ================= */
+
+.menu-screen{
+  width:100vw;
+  height:100vh;
+
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+
+  text-align:center;
+  background:linear-gradient(135deg,#eaf6ff,#cfe9ff,#eaf6ff);
+}
+
+.title{
+  font-size:40px;
+  color:#2b6cb0;
+  margin-bottom:10px;
+}
+
+.subtitle{
+  font-size:18px;
+  color:#4a6fa5;
+  margin-bottom:30px;
+}
+
+/* buttons */
+
+.button-group{
+  display:flex;
+  gap:20px;
+  justify-content:center;
+  align-items:center;
+  position:relative;
+}
+
+/* masuk button */
+
+.btn-primary{
+  background:#2b6cb0;
+  color:white;
+  border:none;
+  padding:12px 28px;
+  font-size:16px;
+  border-radius:30px;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.btn-primary:hover{
+  transform:scale(1.1);
+  background:#1e4f85;
+}
+
+/* tombol membesar */
+
+.big-btn{
+  transform:scale(1.25);
+}
+
+/* tombol kabur */
+
+.btn-secondary{
+  position:absolute;
+  background:white;
+  color:#2b6cb0;
+  border:2px solid #2b6cb0;
+  padding:12px 28px;
+  font-size:16px;
+  border-radius:30px;
+  cursor:pointer;
+  transition:.25s;
+}
+
+.run-away{
+  position:fixed;
+}
+
+/* ================= HOME SCREEN ================= */
+
+.home-screen{
+  min-height:100vh;
+  width:100%;
+  padding:40px;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:80px;
+
+  background:linear-gradient(135deg,#0f2a44,#1e4f86,#4f9de8);
+}
+
+/* ================= FOTO POLAROID ================= */
+
+.photo-section{
+  position:relative;
+  width:320px;
+  height:260px;
+}
+
+.polaroid{
+  position:absolute;
+  width:220px;
+  background:white;
+  padding:10px;
+  border-radius:6px;
+  box-shadow:0 10px 25px rgba(0,0,0,.4);
+  transition:.3s;
+}
+
+.polaroid img{
+  width:100%;
+  border-radius:4px;
+}
+
+.polaroid p{
+  text-align:center;
+  font-size:13px;
+  margin-top:5px;
+}
+
+.polaroid:hover{
+  transform:scale(1.08);
+}
+
+/* posisi */
+
+.p1{
+  transform:rotate(-8deg);
+  left:0;
+}
+
+.p2{
+  transform:rotate(6deg);
+  left:110px;
+  top:90px;
+}
+
+.p3{
+  transform:rotate(-3deg);
+  left:60px;
+  top:-70px;
+}
+
+/* ================= BIRTHDAY CARD ================= */
+
+.birthday-layout{
+  display:flex;
+  align-items:center;
+}
+
+.message-card{
+  max-width:520px;
+  padding:40px;
+  border-radius:14px;
+
+  background:rgba(255,255,255,0.08);
+  backdrop-filter:blur(10px);
+
+  border:2px solid #7ec8ff;
+  box-shadow:0 0 20px rgba(126,200,255,.5);
+
+  color:white;
+  position:relative;
+}
+
+.tag{
+  position:absolute;
+  top:-12px;
+  right:20px;
+
+  background:#7ec8ff;
+  color:#0f2a44;
+
+  padding:5px 14px;
+  border-radius:20px;
+  font-size:12px;
+  font-weight:600;
+}
+
+.message-card h2{
+  margin-bottom:18px;
+  font-size:20px;
+  color:#bfe6ff;
+}
+
+.message-card p{
+  font-size:14px;
+  line-height:1.7;
+  margin-bottom:12px;
+}
+
+.signature{
+  margin-top:20px;
+  color:#d4f0ff;
+}
+
+/* ================= TABLET ================= */
+
+@media(max-width:900px){
+
+.home-screen{
+  flex-direction:column;
+  gap:40px;
+}
+
+.photo-section{
+  width:260px;
+}
+
+.polaroid{
+  width:180px;
+}
+
+.message-card{
+  padding:30px;
+}
+
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:600px){
+
+.title{
+  font-size:28px;
+}
+
+.subtitle{
+  font-size:16px;
+}
+
+.loading-text{
+  font-size:18px;
+}
+
+.btn-primary,
+.btn-secondary{
+  font-size:14px;
+}
+
+.home-screen{
+  flex-direction:column;
+  padding:30px 20px;
+}
+
+.photo-section{
+  width:220px;
+  height:200px;
+}
+
+.polaroid{
+  width:150px;
+}
+
+.message-card{
+  padding:22px;
+}
+
+.message-card h2{
+  font-size:18px;
+}
+
+.message-card p{
+  font-size:13px;
+}
+
+}
+/* ================= HOME SCREEN ================= */
+
+.home-screen{
+  min-height:100vh;
+  width:114.5%;
+  padding:50px 40px;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:60px;
+
+  background:linear-gradient(135deg,#0f2a44,#1e4f86,#4f9de8);
+}
+
+/* ================= POLAROID PHOTO ================= */
+
+.photo-section{
+  position:relative;
+  width:320px;
+  height:260px;
+}
+
+/* polaroid frame */
+
+.polaroid{
+  position:absolute;
+  width:220px;
+  background:white;
+  padding:10px;
+  border-radius:8px;
+
+  box-shadow:0 12px 25px rgba(0,0,0,0.35);
+
+  transition:0.3s;
+}
+
+.polaroid img{
+  width:100%;
+  border-radius:6px;
+}
+
+.polaroid p{
+  text-align:center;
+  font-size:13px;
+  margin-top:6px;
+  color:#333;
+}
+
+.polaroid:hover{
+  transform:scale(1.08) rotate(0deg);
+}
+
+/* posisi foto */
+
+.p1{
+  transform:rotate(-8deg);
+  left:0;
+}
+
+.p2{
+  transform:rotate(6deg);
+  left:110px;
+  top:90px;
+}
+
+.p3{
+  transform:rotate(-4deg);
+  left:70px;
+  top:-70px;
+}
+
+/* ================= BIRTHDAY LAYOUT ================= */
+
+.birthday-layout{
+  display:flex;
+  align-items:center;
+  gap:40px;
+}
+
+/* ================= FOTO TAMBAHAN ================= */
+
+.photo{
+  width:300px;
+  margin-top: -30px;
+  border-radius:10px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.35);
+}
+
+.photo1{
+  transform:rotate(-6deg);
+}
+
+.photo2{
+  transform:rotate(5deg);
+}
+
+/* ================= MESSAGE CARD ================= */
+
+.message-card{
+  max-width:520px;
+  padding:40px;
+  border-radius:16px;
+
+  background:rgba(255,255,255,0.08);
+  backdrop-filter:blur(12px);
+
+  border:2px solid #7ec8ff;
+
+  box-shadow:0 8px 20px rgba(0,0,0,0.2);
+
+  color:white;
+  position:relative;
+
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+/* efek hover profesional */
+.message-card:hover{
+  transform: translateY(-12px);
+  
+  box-shadow:
+    0 20px 40px rgba(0,0,0,0.25),
+    0 10px 20px rgba(0,120,255,0.25),
+    0 0 20px rgba(126,200,255,0.6);
+}
+.tag{
+  position:absolute;
+  top:-14px;
+  right:20px;
+
+  background:#7ec8ff;
+  color:#0f2a44;
+
+  padding:6px 16px;
+  border-radius:20px;
+
+  font-size:12px;
+  font-weight:600;
+}
+
+/* title */
+
+.message-card h2{
+  margin-bottom:18px;
+  font-size:20px;
+  color:#bfe6ff;
+}
+
+/* text */
+
+.message-card p{
+  font-size:14px;
+  line-height:1.7;
+  margin-bottom:12px;
+}
+
+.signature{
+  margin-top:20px;
+  color:#d4f0ff;
+}
+
+/* ================= TABLET ================= */
+
+@media(max-width:900px){
+
+.home-screen{
+  flex-direction:column;
+  gap:0px;
+  width: 100%;
+  height: 100vh;
+ }
+
+.birthday-layout{
+  flex-direction:column;
+}
+
+.photo-section{
+  width:260px;
+}
+
+.polaroid{
+  width:180px;
+}
+
+.message-card{
+  padding:30px;
+}
+
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:600px){
+
+.home-screen{
+  padding:30px 20px;
+}
+
+.photo-section{
+  width:250px;
+  height:200px;
+}
+
+.polaroid{
+  width:150px;
+}
+
+.message-card{
+  padding:22px;
+}
+
+.message-card h2{
+  font-size:18px;
+}
+
+.message-card p{
+  font-size:13px;
+}
+
+.photo{
+  width:120px;
+}
+
+}
