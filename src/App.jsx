@@ -1,6 +1,9 @@
 import { useState, useEffect } from "react";
 import "./App.css";
 
+import foto1 from "./assets/foto1.jpg";
+import foto2 from "./assets/foto2.jpg";
+
 function App() {
 
   const [loading, setLoading] = useState(true);
@@ -92,17 +95,17 @@ function App() {
       <div className="photo-section">
 
         <div className="polaroid p1">
-          <img src="src/assets/foto1.jpg" alt="" />
+          <img src={foto1} alt="" />
           <p>Our Moment</p>
         </div>
 
         <div className="polaroid p2">
-          <img src="src/assets/foto2.jpg" alt="" />
+          <img src={foto2} alt="" />
           <p>Sweet Day</p>
         </div>
 
         <div className="polaroid p3">
-          <img src="src/assets/foto1.jpg" alt="" />
+          <img src={foto1} alt="" />
           <p>Memories</p>
         </div>
 
@@ -110,37 +113,37 @@ function App() {
 
       <div className="birthday-layout">
 
-  <div className="photo-section">
-    <img src="src/assets/foto1.jpg" className="photo photo1"/>
-    <img src="src/assets/foto2.jpg" className="photo photo2"/>
-  </div>
+        <div className="photo-section">
+          <img src={foto1} className="photo photo1" />
+          <img src={foto2} className="photo photo2" />
+        </div>
 
-  <div className="message-card">
+        <div className="message-card">
 
-    <div className="tag">ALWAYS ONLY</div>
+          <div className="tag">ALWAYS ONLY</div>
 
-    <h2>MISSION: HAPPY LEVEL UP DAY!</h2>
+          <h2>MISSION: HAPPY LEVEL UP DAY!</h2>
 
-    <p>
-      Hi baby! <br/><br/>
-      Happy special 25th birthday cintaku! 🤍🤍  
-      Dikehidupan ini, adek beruntung karena memiliki kakak didalam hidup adek.
-    </p>
+          <p>
+            Hi baby! <br/><br/>
+            Happy special 25th birthday cintaku! 🤍🤍  
+            Dikehidupan ini, adek beruntung karena memiliki kakak didalam hidup adek.
+          </p>
 
-    <p>
-      Sayang.. adek berdoa semoga Tuhan selalu berada di setiap langkah kakak ya,
-      semoga semua keinginan kakak di tahun kemarin, tahun ini dan tahun berikutnya
-      terwujud.
-    </p>
+          <p>
+            Sayang.. adek berdoa semoga Tuhan selalu berada di setiap langkah kakak ya,
+            semoga semua keinginan kakak di tahun kemarin, tahun ini dan tahun berikutnya
+            terwujud.
+          </p>
 
-    <p className="signature">
-      Happy birthday, and may each of your days be filled with
-      extraordinary joy and achievements! 🎉🎂
-    </p>
+          <p className="signature">
+            Happy birthday, and may each of your days be filled with
+            extraordinary joy and achievements! 🎉🎂
+          </p>
 
-  </div>
+        </div>
 
-</div>
+      </div>
 
     </div>
   );
